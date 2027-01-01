@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧 · 剧本审稿"
+  short_description: "短剧工作坊 · 审查短剧剧本的逻辑、动机、信息泄漏、重复场景、连续性和拍摄可行性，提供局部修订。"
+  default_prompt: "$drama-reviewer 审稿。甲从未见过乙，也没人介绍，进店就准确喊出乙的小名。"

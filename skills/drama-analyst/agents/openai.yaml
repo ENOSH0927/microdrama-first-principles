@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧 · 拉片分析"
+  short_description: "短剧工作坊 · 对用户提供的短剧视频、字幕、分镜或文本做逐段拉片，拆解注意力、表演、节奏和可迁移的叙事方法。"
+  default_prompt: "$drama-analyst 只按这段文字拉片。甲亮单，乙也亮单。店员把柜门锁上。"

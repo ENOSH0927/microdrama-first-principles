@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧 · 分镜设计"
+  short_description: "短剧工作坊 · 将已定剧本或导演调度拆成可拍摄的逐镜分镜表、时长预算和连续性记录。"
+  default_prompt: "$drama-storyboard 把两人亮单、店员锁柜、两人对视拆成竖屏十二秒分镜。"

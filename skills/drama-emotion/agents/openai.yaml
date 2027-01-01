@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧 · 情绪设计"
+  short_description: "短剧工作坊 · 诊断短剧情绪节奏、爽点、虐点与情感兑现，按节拍绘制预期情绪曲线。"
+  default_prompt: "$drama-emotion 给争领毛衣到发现双方认识的过程设计情绪节拍。"

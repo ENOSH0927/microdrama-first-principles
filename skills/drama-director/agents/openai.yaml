@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧 · 导演设计"
+  short_description: "短剧工作坊 · 将短剧场景转化为导演阐述、演员行动、空间调度、声音与剪辑方案，兼顾低预算拍摄。"
+  default_prompt: "$drama-director 两人隔柜台争衣，店员锁柜。用一个场景完成导演设计。"

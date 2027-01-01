@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧 · 首席编剧"
+  short_description: "短剧工作坊 · 将创意开发成连续短剧的故事方案、分集大纲或完整剧本。适合多集主线规划与续写。"
+  default_prompt: "$drama-creator 写三集洗衣店轻喜剧，两人争领一件红毛衣。"

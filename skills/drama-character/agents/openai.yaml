@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧 · 人物设计"
+  short_description: "短剧工作坊 · 设计短剧人物动机、人物关系、对白声线和弧光，修复行为突兀或角色同质化。"
+  default_prompt: "$drama-character 给两个取衣人设计不同的说话方式和不能退让的原因。"

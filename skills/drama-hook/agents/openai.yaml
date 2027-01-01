@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧 · 开场与集尾"
+  short_description: "短剧工作坊 · 为短剧设计开场钩子、集尾悬念和跨集兑现，比较可拍的切点。"
+  default_prompt: "$drama-hook 为同一件毛衣两张取衣单设计三版开头和一个集尾。"
