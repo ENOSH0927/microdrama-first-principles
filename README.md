@@ -1,6 +1,16 @@
 # 短剧创作的第一性原理
 
-**First Principles of Micro-Drama** · v0.2.0 · 中文创作手册
+**First Principles of Micro-Drama** · v0.3.0 · 中文创作手册
+
+## 从零写完一部短剧
+
+[十步工作坊与空白练习](skills/microdrama-workshop/references/workshop.md) · [《留一盏灯》三集完整剧本](skills/microdrama-workshop/references/screenplay.md) · [Codex 技能](skills/microdrama-workshop/SKILL.md)
+
+从退休父亲想继续被需要的愿望出发，比较三种题材，推导人物关系、冲突、结构、情绪曲线和分集，最后对照两版结尾。
+
+**安装**　将整个 `skills/microdrama-workshop` 文件夹复制到 Codex 用户技能目录（默认 `~/.codex/skills/`），保留 references 和 agents 子目录。在新会话中试用下面的请求。
+
+> $microdrama-workshop 写一部三集轻喜剧。两个陌生人在洗衣店等同一件红毛衣。先列分集，再写完整剧本。
 
 > 「师傅，这张全家福，能把我洗掉吗？」
 

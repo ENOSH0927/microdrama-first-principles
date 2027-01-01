@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧创作工作坊"
+  short_description: "从人性需求出发设计原创短剧、分集剧本与可验证的改稿方案"
+  default_prompt: "请用 $microdrama-workshop 将我的一句创意写成三集原创短剧，并给出一处改稿对照。"
